@@ -1,6 +1,9 @@
+<!-- @format -->
+
 # Install No Code Architect Toolkit with Docker
 
 Installation of No Code Architect Toolkit with Docker offers the following advantages:
+
 - Install No Code Architect Toolkit in a clean environment.
 - Simplify the setup process.
 - Avoid compatibility issues across different operating systems with Docker's consistent environment.
@@ -15,9 +18,9 @@ Installation of No Code Architect Toolkit with Docker offers the following advan
 
 Point your domain/subdomain to the server. Add an A record to route the domain/subdomain accordingly:
 
-- **Type**: A  
-- **Name**: The desired domain/subdomain  
-- **IP Address**: `<IP_OF_YOUR_SERVER>`  
+- **Type**: A
+- **Name**: The desired domain/subdomain
+- **IP Address**: `<IP_OF_YOUR_SERVER>`
 
 ---
 
@@ -56,6 +59,7 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin 
 Create a `docker-compose.yml` file and paste the following configuration:
 
 ### With SSL Support
+
 Enables SSL/TLS for secure, encrypted communications. Ideal for those wanting a hands-off approach to SSL setup.
 
 ```yaml
@@ -165,7 +169,7 @@ API_KEY=your_api_key_here
 
 ## 5. Start Docker Compose
 
-Start No Code Architect Toolkit  using the following command:
+Start No Code Architect Toolkit using the following command:
 
 ```bash
 docker compose up -d
@@ -186,6 +190,7 @@ docker compose stop
 To restart and reload env vars
 
 # First update your .env file with the correct values
+
 # Then run:
 
 ```bash
@@ -198,3 +203,7 @@ docker compose up -d --force-recreate ncat
 
 No Code Architect Toolkit is now accessible through the specified APP_URL. For example:  
 [https://example.com](https://example.com)
+
+## 시작, 실행
+
+docker compose -f docker-compose.local.minio.n8n.yml up -d
